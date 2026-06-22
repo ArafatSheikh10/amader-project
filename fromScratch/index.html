@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aschtelbe</title>
+    <link rel="icon" type="image/x-icon" href="../fromScratch/assets/img/logo/favicon.png">
+    <link rel="stylesheet" href="assets/vendor/animate/animate.min.css" />
+    <link rel="stylesheet" href="assets/vendor/fontawesome-pro/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css" />
+    <link rel="stylesheet" href="assets/vendor/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="style.css?v=20260617-35" />
+  </head>
+  <body>
+    <svg class="schtelbeGlassFilterDefs" aria-hidden="true" focusable="false">
+      <filter
+        id="schtelbeGlassHeaderDomRefraction"
+        x="-16%"
+        y="-220%"
+        width="132%"
+        height="520%"
+        color-interpolation-filters="sRGB"
+      >
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.014 0.032"
+          numOctaves="3"
+          seed="11"
+          result="schtelbeGlassRefractionNoise"
+        />
+        <feGaussianBlur
+          in="schtelbeGlassRefractionNoise"
+          stdDeviation="1.35"
+          result="schtelbeGlassSoftNoise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="schtelbeGlassSoftNoise"
+          scale="16"
+          xChannelSelector="R"
+          yChannelSelector="G"
+          result="schtelbeGlassDisplaced"
+        />
+        <feColorMatrix
+          in="schtelbeGlassDisplaced"
+          type="matrix"
+          values="1.12 0 0 0 0.02 0 1.1 0 0 0.02 0 0 1.2 0 0.03 0 0 0 1 0"
+        />
+      </filter>
+    </svg>
+
+    <header class="schtelbeGlassSiteHeader">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="schtelbeGlasslogo">
+              <a href="index.html"><img src="assets/img/logo/logo.png" alt="logo"></a>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="d-flex align-item-center justify-content-end gap-5">
+              <nav class="schtelbeGlassMainNav" aria-label="Primary navigation">
+                <a href="#">Services</a>
+                <a href="#">How we work</a>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                  Case studies <span><i class="fa-solid fa-angle-down"></i></span>
+                </a>
+                                
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <div class="schtelbeGlasslogo">
+                          <a href="index.html"><img src="assets/img/logo/logo-2.png" alt="logo 2"></a>
+                        </div>
+                        <button type="button" class="dropdown-close" data-bs-dismiss="modal" aria-label="Close">back</button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="d-flex flex-column gap-2">
+                          <a class="nav-link" href="#">Logistics</a>
+                          <a class="nav-link" href="#">AppLine</a>
+                          <a class="nav-link" href="#">Call center</a>
+                          <a class="nav-link" href="#">Production</a>
+                          <a class="nav-link" href="#">Decathlon Latvia</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+              <div class="theme-btn">
+                <a href="javascript:void(0)"> Contact Us </a>
+              </div>
+              <button class="menu-trigger"><span><i class="fa-solid fa-bars"></i></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="schtelbeGlassPageContent" aria-label="Page sections">
+
+    <section
+      id="schtelbeGlassHome"
+      class="hero-section"
+    >
+      <div class="hero-bg">
+        <img src="assets/img/shape/shape-5.png" alt="thumb" />
+      </div>
+
+      <div class="schtelbeHeroGlassShape" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="subtitle slide-3">SOME KIND OF MOTTO</span>
+
+        <h2 class="title-slide">FROM VISION</h2>
+
+        <h1 class="title-slide">TO SOLUTION</h1>
+
+        <div class="text slide-5">
+          <p>
+            Schtelbe Technologies offers custom software development for your
+            business.
+          </p>
+        </div>
+
+        <div class="theme-btn slide-6">
+          <a href="javascript:void(0)"> Contact Us </a>
+        </div>
+      </div>
+
+      <div class="video-btn grow-2">
+        <svg
+          width="80"
+          height="80"
+          viewBox="0 0 80 80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M80 37.6006V42.2807C79.9511 42.5562 79.8963 42.8317 79.8552 43.1112C79.6047 44.8308 79.4618 46.5738 79.0938 48.268C77.0056 57.8607 72.0717 65.72 64.2471 71.639C54.5124 79.002 43.5505 81.4427 31.5964 78.9551C22.028 76.9639 14.2504 71.9555 8.30075 64.233C1.87356 55.8929 -0.799876 46.396 0.206086 35.9436C1.02025 27.4745 4.31409 19.9982 9.96431 13.6161C16.1606 6.62047 23.8775 2.26088 33.1034 0.621401C34.6084 0.353691 36.135 0.20518 37.6517 0C39.2135 0 40.7773 0 42.3391 0C42.5406 0.0449441 42.7383 0.115291 42.9419 0.12897C49.1988 0.570595 55.0525 2.35664 60.3955 5.62388C70.7585 11.9649 77.1367 21.1081 79.3757 33.0672C79.6555 34.564 79.7945 36.0882 80 37.6006ZM29.9955 39.9416C29.9955 44.778 30.0013 49.6125 29.9896 54.4488C29.9876 55.252 30.1207 55.9613 30.8918 56.3736C31.6336 56.7683 32.2853 56.5026 32.9331 56.0864C40.4583 51.25 47.9912 46.4214 55.5183 41.585C57.0684 40.5904 57.0664 39.289 55.5164 38.2943C47.9893 33.4599 40.4583 28.6314 32.9312 23.793C32.2814 23.3768 31.6297 23.115 30.8899 23.5097C30.1168 23.922 29.9876 24.6333 29.9896 25.4345C30.0033 30.2708 29.9955 35.1053 29.9955 39.9416Z"
+            fill="white"
+            fill-opacity="0.5"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <section id="schtelbeGlassAbout" class="about-section parallax-section">
+      <div class="about-shape-1">
+        <img src="assets/img/shape/shape-1.png" alt="shape" />
+      </div>
+      <div class="about-shape-2">
+        <img src="assets/img/shape/shape-2.png" alt="shape" />
+      </div>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-xl-5">
+            <div class="about-content">
+              <p class="slide-2">about who you are</p>
+              <h2 class="slide-3">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </h2>
+              <h2 class="slide-4">Donec in velit consectetur.</h2>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="about-heading">
+              <h2 class="blur-fade">Lorem ipsum</h2>
+            </div>
+
+            <div class="about-counting">
+              <div class="item parallax-card grow-2">
+                <div class="item-bg">
+                  <svg
+                    width="295"
+                    height="249"
+                    viewBox="0 0 295 249"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      stroke="white"
+                      stroke-width="5"
+                    />
+                    <g filter="url(#filter0_i_80_2937)">
+                      <rect
+                        width="294.143"
+                        height="249"
+                        rx="20"
+                        fill="black"
+                        fill-opacity="0.13"
+                      />
+                    </g>
+                    <rect
+                      x="3.01172"
+                      y="3"
+                      width="288.12"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="3"
+                      y="3"
+                      width="288"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <defs>
+                      <filter
+                        id="filter0_i_80_2937"
+                        x="0"
+                        y="0"
+                        width="294.143"
+                        height="262.5"
+                        filterUnits="userSpaceOnUse"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feFlood
+                          flood-opacity="0"
+                          result="BackgroundImageFix"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in="SourceGraphic"
+                          in2="BackgroundImageFix"
+                          result="shape"
+                        />
+                        <feColorMatrix
+                          in="SourceAlpha"
+                          type="matrix"
+                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                          result="hardAlpha"
+                        />
+                        <feOffset dy="38" />
+                        <feGaussianBlur stdDeviation="6.75" />
+                        <feComposite
+                          in2="hardAlpha"
+                          operator="arithmetic"
+                          k2="-1"
+                          k3="1"
+                        />
+                        <feColorMatrix
+                          type="matrix"
+                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.21 0"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in2="shape"
+                          result="effect1_innerShadow_80_2937"
+                        />
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <h3>+23</h3>
+                <p>
+                  Lorem ipsum dolor sitars amet, consectetur rautres adipiscing
+                  onecartuk in in velit consectetur
+                </p>
+              </div>
+              <div class="item parallax-card grow-3 last">
+                <div class="item-bg">
+                  <svg
+                    width="295"
+                    height="249"
+                    viewBox="0 0 295 249"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      stroke="white"
+                      stroke-width="5"
+                    />
+                    <g filter="url(#filter0_i_80_2937)">
+                      <rect
+                        width="294.143"
+                        height="249"
+                        rx="20"
+                        fill="black"
+                        fill-opacity="0.13"
+                      />
+                    </g>
+                    <rect
+                      x="3.01172"
+                      y="3"
+                      width="288.12"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="3"
+                      y="3"
+                      width="288"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <defs>
+                      <filter
+                        id="filter0_i_80_2937"
+                        x="0"
+                        y="0"
+                        width="294.143"
+                        height="262.5"
+                        filterUnits="userSpaceOnUse"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feFlood
+                          flood-opacity="0"
+                          result="BackgroundImageFix"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in="SourceGraphic"
+                          in2="BackgroundImageFix"
+                          result="shape"
+                        />
+                        <feColorMatrix
+                          in="SourceAlpha"
+                          type="matrix"
+                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                          result="hardAlpha"
+                        />
+                        <feOffset dy="38" />
+                        <feGaussianBlur stdDeviation="6.75" />
+                        <feComposite
+                          in2="hardAlpha"
+                          operator="arithmetic"
+                          k2="-1"
+                          k3="1"
+                        />
+                        <feColorMatrix
+                          type="matrix"
+                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.21 0"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in2="shape"
+                          result="effect1_innerShadow_80_2937"
+                        />
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <h3>+1.000</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="companies">
+      <div class="container">
+        <div class="companies__wrapper">
+          <div class="companies__content">
+            <h2 class="title-slide">
+              We have experts <br />
+              working in
+            </h2>
+          </div>
+
+          <div class="companies__logos slide-3">
+            <div class="marquee-right">
+              <div class="marquee-inner">
+                <img src="assets/img/logo/brand-1.svg" alt="Apple" />
+                <img src="assets/img/logo/brand-2.svg" alt="Riseba" />
+                <img src="assets/img/logo/brand-3.svg" alt="Microsoft" />
+                <img src="assets/img/logo/brand-4.svg" alt="Citadele" />
+                <img src="assets/img/logo/brand-5.svg" alt="Google" />
+                <img src="assets/img/logo/brand-6.svg" alt="Luminor" />
+                <img src="assets/img/logo/brand-7.svg" alt="UiPath" />
+                <img src="assets/img/logo/brand-8.svg" alt="Amazon" />
+              </div>
+              <div class="marquee-inner">
+                <img src="assets/img/logo/brand-1.svg" alt="Apple" />
+                <img src="assets/img/logo/brand-2.svg" alt="Riseba" />
+                <img src="assets/img/logo/brand-3.svg" alt="Microsoft" />
+                <img src="assets/img/logo/brand-4.svg" alt="Citadele" />
+                <img src="assets/img/logo/brand-5.svg" alt="Google" />
+                <img src="assets/img/logo/brand-6.svg" alt="Luminor" />
+                <img src="assets/img/logo/brand-7.svg" alt="UiPath" />
+                <img src="assets/img/logo/brand-8.svg" alt="Amazon" />
+              </div>
+            </div>
+            <div class="marquee-left">
+              <div class="marquee-inner">
+                <img src="assets/img/logo/brand-1.svg" alt="Apple" />
+                <img src="assets/img/logo/brand-2.svg" alt="Riseba" />
+                <img src="assets/img/logo/brand-3.svg" alt="Microsoft" />
+                <img src="assets/img/logo/brand-4.svg" alt="Citadele" />
+                <img src="assets/img/logo/brand-5.svg" alt="Google" />
+                <img src="assets/img/logo/brand-6.svg" alt="Luminor" />
+                <img src="assets/img/logo/brand-7.svg" alt="UiPath" />
+                <img src="assets/img/logo/brand-8.svg" alt="Amazon" />
+              </div>
+              <div class="marquee-inner">
+                <img src="assets/img/logo/brand-1.svg" alt="Apple" />
+                <img src="assets/img/logo/brand-2.svg" alt="Riseba" />
+                <img src="assets/img/logo/brand-3.svg" alt="Microsoft" />
+                <img src="assets/img/logo/brand-4.svg" alt="Citadele" />
+                <img src="assets/img/logo/brand-5.svg" alt="Google" />
+                <img src="assets/img/logo/brand-6.svg" alt="Luminor" />
+                <img src="assets/img/logo/brand-7.svg" alt="UiPath" />
+                <img src="assets/img/logo/brand-8.svg" alt="Amazon" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="solutions-section"
+      style="background-image: url(assets/img/thumbs/bg.webp)"
+    >
+      <div class="solutions-section__bg-graphic" aria-hidden="true">
+        <div class="interactive-click-hint grow-2">CLICK</div>
+      </div>
+
+      <div class="solutions-container">
+        <div class="solutions-grid">
+          <div class="solutions-grid__left">
+            <span class="solutions-subtitle slide-2">SOLUTIONS</span>
+            <h2 class="solutions-title title-slide">
+              Schtelbe Technologies offers
+            </h2>
+
+            <div class="offers-list">
+              <div class="offer-card slide-3">
+                <div class="offer-top">
+                  <span class="offer-card__text">Mobile development</span>
+                  <svg
+                    class="offer-card__icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </div>
+                <div class="offer-contents">
+                  <p class="offer-subtitle">about offer</p>
+                  <p class="offer-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </p>
+                </div>
+              </div>
+              <div class="offer-card slide-3">
+                <div class="offer-top">
+                  <span class="offer-card__text"
+                    >Robotic Process Automation (RPA)</span
+                  >
+                  <svg
+                    class="offer-card__icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </div>
+                <div class="offer-contents">
+                  <p class="offer-subtitle">about offer</p>
+                  <p class="offer-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </p>
+                </div>
+              </div>
+              <div class="offer-card slide-3">
+                <div class="offer-top">
+                  <span class="offer-card__text">Executive Support Apps</span>
+                  <svg
+                    class="offer-card__icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                  </svg>
+                </div>
+                <div class="offer-contents">
+                  <p class="offer-subtitle">about offer</p>
+                  <p class="offer-title">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="solutions-grid__right"></div>
+        </div>
+
+        <div class="tech-panel">
+          <div class="tech-panel__header">
+            <h3 class="tech-panel__title title-slide">Our Technologies</h3>
+            <p class="tech-panel__desc slide-3">
+              Lorem ipsum dolor sitars amet.
+            </p>
+          </div>
+
+          <div class="tech-panel__grid">
+            <div class="tech-logo grow-2">
+              <img src="assets/img/logo/s-icon-1.svg" alt="Swift" />
+            </div>
+            <div class="tech-logo grow-3">
+              <img src="assets/img/logo/s-icon-2.svg" alt="C#" />
+            </div>
+            <div class="tech-logo grow-4">
+              <img src="assets/img/logo/s-icon-3.svg" alt="Azure" />
+            </div>
+            <div class="tech-logo grow-2">
+              <img src="assets/img/logo/s-icon-4.svg" alt="UiPath" />
+            </div>
+            <div class="tech-logo grow-3">
+              <img src="assets/img/logo/s-icon-5.svg" alt="Flutter" />
+            </div>
+            <div class="tech-logo grow-4">
+              <img src="assets/img/logo/s-icon-6.svg" alt="Firebase" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <img class="shape-1" src="assets/img/thumbs/thumb-4.webp" alt="shape" />
+      <img class="shape-2" src="assets/img/thumbs/thumb-5.webp" alt="shape" />
+    </section>
+
+    <section class="experts-section">
+      <div class="experts-container">
+        <h2 class="experts-title title-slide">
+          WE HAVE EXPERTS <br />
+          WORKING IN
+        </h2>
+
+        <div class="experts-grid">
+          <div class="expert-card grow-2">
+            <div class="expert-card__brand">
+              <img
+                src="assets/img/logo/s-icon-9.svg"
+                alt="Apple logo"
+                class="brand-logo"
+              />
+            </div>
+            <div class="expert-card__info">
+              <span class="company-name">Apple</span>
+              <span class="department-label">SOLUTIONS</span>
+            </div>
+          </div>
+
+          <div class="expert-card grow-3">
+            <div class="expert-card__brand">
+              <img
+                src="assets/img/logo/s-icon-10.svg"
+                alt="RISEBA logo"
+                class="brand-logo"
+              />
+            </div>
+            <div class="expert-card__info">
+              <span class="company-name">Riseba</span>
+              <span class="department-label">SOLUTIONS</span>
+            </div>
+          </div>
+
+          <div class="expert-card grow-4">
+            <div class="expert-card__brand">
+              <img
+                src="assets/img/logo/s-icon-11.svg"
+                alt="Microsoft logo"
+                class="brand-logo"
+              />
+            </div>
+            <div class="expert-card__info">
+              <span class="company-name">Microsoft</span>
+              <span class="department-label">SOLUTIONS</span>
+            </div>
+          </div>
+
+          <div class="expert-card grow-5">
+            <div class="expert-card__brand">
+              <img
+                src="assets/img/logo/s-icon-12.svg"
+                alt="Citadele logo"
+                class="brand-logo"
+              />
+            </div>
+            <div class="expert-card__info">
+              <span class="company-name">Citadele</span>
+              <span class="department-label">SOLUTIONS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="experts-shape"></div>
+    </section>
+
+    <section class="who-we-are-section">
+      <div class="who-we-are-shape">
+        <img src="assets/img/shape/shape-4.png" alt="shape" />
+      </div>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-xl-12">
+            <div class="who-content">
+              <p class="slide-2">about who you are</p>
+              <h1 class="title-slide">Individual Approach Model</h1>
+              <div class="step-card-wrap">
+                <div class="step-card slide-2">
+                  <div class="top">
+                    <div class="top-out">
+                      <h5 class="subtitle">Step</h5>
+                      <h3 class="title">01</h3>
+                    </div>
+                    <div class="top-in">
+                      <img
+                        class="thumb"
+                        src="assets/img/thumbs/thumb-3.png"
+                        alt="thumb"
+                      />
+                      <p class="text">
+                        Budget confirmation Tech request confirmation Deadlines
+                        confirmation Contract signing
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bottom">
+                    <div class="bottom-info">
+                      <img
+                        class="icon"
+                        src="assets/img/icon/icon-2.svg"
+                        alt="icon"
+                      />
+                      <p class="text">Goal definition</p>
+                    </div>
+                    <div class="bottom-tag-wrap">
+                      <span class="tag">Schtelbe</span>
+                      <span class="tag">You</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="step-card slide-3">
+                  <div class="top">
+                    <div class="top-out">
+                      <h5 class="subtitle">Step</h5>
+                      <h3 class="title">02</h3>
+                    </div>
+                    <div class="top-in">
+                      <img
+                        class="thumb"
+                        src="assets/img/thumbs/thumb-3.png"
+                        alt="thumb"
+                      />
+                      <p class="text">
+                        Budget confirmation Tech request confirmation Deadlines
+                        confirmation Contract signing
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bottom">
+                    <div class="bottom-info">
+                      <img
+                        class="icon"
+                        src="assets/img/icon/icon-3.svg"
+                        alt="icon"
+                      />
+                      <p class="text">Prototype visualisation</p>
+                    </div>
+                    <div class="bottom-tag-wrap">
+                      <span class="tag">Schtelbe</span>
+                      <span class="tag">You</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="step-card slide-4">
+                  <div class="top">
+                    <div class="top-out">
+                      <h5 class="subtitle">Step</h5>
+                      <h3 class="title">03</h3>
+                    </div>
+                    <div class="top-in">
+                      <img
+                        class="thumb"
+                        src="assets/img/thumbs/thumb-3.png"
+                        alt="thumb"
+                      />
+                      <p class="text">
+                        Budget confirmation Tech request confirmation Deadlines
+                        confirmation Contract signing
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bottom">
+                    <div class="bottom-info">
+                      <img
+                        class="icon"
+                        src="assets/img/icon/icon-5.svg"
+                        alt="icon"
+                      />
+                      <p class="text">Contract signing</p>
+                    </div>
+                    <div class="bottom-tag-wrap">
+                      <span class="tag">Schtelbe</span>
+                      <span class="tag">You</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="step-card slide-5">
+                  <div class="top">
+                    <div class="top-out">
+                      <h5 class="subtitle">Step</h5>
+                      <h3 class="title">04</h3>
+                    </div>
+                    <div class="top-in">
+                      <img
+                        class="thumb"
+                        src="assets/img/thumbs/thumb-3.png"
+                        alt="thumb"
+                      />
+                      <p class="text">
+                        Budget confirmation Tech request confirmation Deadlines
+                        confirmation Contract signing
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bottom">
+                    <div class="bottom-info">
+                      <img
+                        class="icon"
+                        src="assets/img/icon/icon-1.svg"
+                        alt="icon"
+                      />
+                      <p class="text">Development</p>
+                    </div>
+                    <div class="bottom-tag-wrap">
+                      <span class="tag">Schtelbe</span>
+                      <span class="tag">You</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="step-card slide-6">
+                  <div class="top">
+                    <div class="top-out">
+                      <h5 class="subtitle">Step</h5>
+                      <h3 class="title">05</h3>
+                    </div>
+                    <div class="top-in">
+                      <img
+                        class="thumb"
+                        src="assets/img/thumbs/thumb-3.png"
+                        alt="thumb"
+                      />
+                      <p class="text">
+                        Budget confirmation Tech request confirmation Deadlines
+                        confirmation Contract signing
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bottom">
+                    <div class="bottom-info">
+                      <img
+                        class="icon"
+                        src="assets/img/icon/icon-6.svg"
+                        alt="icon"
+                      />
+                      <p class="text">Project testing</p>
+                    </div>
+                    <div class="bottom-tag-wrap">
+                      <span class="tag">Schtelbe</span>
+                      <span class="tag">You</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="step-card slide-7">
+                  <div class="top">
+                    <div class="top-out">
+                      <h5 class="subtitle">Step</h5>
+                      <h3 class="title">06</h3>
+                    </div>
+                    <div class="top-in">
+                      <img
+                        class="thumb"
+                        src="assets/img/thumbs/thumb-3.png"
+                        alt="thumb"
+                      />
+                      <p class="text">
+                        Budget confirmation Tech request confirmation Deadlines
+                        confirmation Contract signing
+                      </p>
+                    </div>
+                  </div>
+                  <div class="bottom">
+                    <div class="bottom-info">
+                      <img
+                        class="icon"
+                        src="assets/img/icon/icon-4.svg"
+                        alt="icon"
+                      />
+                      <p class="text">Implementation</p>
+                    </div>
+                    <div class="bottom-tag-wrap">
+                      <span class="tag">Schtelbe</span>
+                      <span class="tag">You</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects">
+      <div class="container">
+        <div class="projects__content">
+          <!-- Left Content -->
+          <div class="projects__info">
+            <span class="projects__subtitle slide-2">ABOUT PROJECTS</span>
+
+            <h2 class="projects__title title-slide">
+              Our Biggest <span>projects</span>
+            </h2>
+
+            <p class="slide-4">
+              Schtelbe Technologies team develops custom software while
+              maintaining close contact with leading developers, as well as with
+              recognized experts from various industries.
+            </p>
+
+            <p class="slide-6">
+              Duis porta urna sem, eget volutpat erat blandit eget. Praesent
+              ultrices metus nunc, in condimentum nisl suscipit non.
+            </p>
+          </div>
+
+          <!-- Featured Card -->
+          <div class="project-card project-card--featured slide-left-3">
+            <img src="assets/img/thumbs/project-thumb.webp" alt="" />
+
+            <div class="project-card__tags">
+              <span>IT</span>
+              <span>Retail</span>
+            </div>
+
+            <div class="project-card__content">
+              <img src="assets/img/icon/icon-7.svg" alt="" />
+              <h3>Picking Module</h3>
+
+              <p>
+                Picking module helped to significantly decrease the workload for
+                the team during the COVID period, positively impacting business.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Cards -->
+          <div class="projects__sidebar">
+            <div class="project-card slide-up-3">
+              <img src="assets/img/thumbs/project-thumb-2.webp" alt="" />
+
+              <div class="project-card__tags">
+                <span>Health & Wellness</span>
+                <span>Food & Beverage</span>
+              </div>
+              <div class="project-card__content">
+                <img src="assets/img/icon/icon-9.svg" alt="" />
+                <h3>AppLine</h3>
+
+                <p>
+                  AI-powered application helping users balance consumed and
+                  burned calories.
+                </p>
+              </div>
+            </div>
+
+            <div class="project-card slide-3">
+              <img src="assets/img/thumbs/project-thumb-3.webp" alt="" />
+
+              <div class="project-card__tags">
+                <span>IT</span>
+                <span>Retail</span>
+              </div>
+
+              <div class="project-card__content">
+                <img src="assets/img/icon/icon-8.svg" alt="" />
+                <h3>Picking Module</h3>
+
+                <p>
+                  Picking module helped decrease workload and improve future
+                  business operations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="schtelbeGlassContacts" class="footer-section">
+      <div class="footer-shape">
+        <img src="assets/img/shape/shape-3.png" alt="shape" />
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12 text-end">
+            <div class="footer-btn grow-2">
+              <a href="javascript:void(0)" class="glass-btn"> We are represented in </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom blur-fade">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-6">
+              <div class="footer-widget-about">
+                <div class="f-logo">
+                  <a href="javascript:void(0)"
+                    ><img src="assets/img/logo/logo-2.png" alt="logo"
+                  /></a>
+                </div>
+                <p>Thinking about a new project or initiative?</p>
+                <a href="javascript:void(0)" class="fw-button"> Contact Us </a>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-menu">
+                <h3>Case studies</h3>
+                <ul>
+                  <li>
+                    <a href="javascript:void(0)">
+                      Transforming Logistics: A Smarter Way to Track and Manage
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AppLine: Smart Calorie & Health Tracker </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AI Shift management tool </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Production Stages Visibility Improvement </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Picking Module for Decathlon Latvia </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-content">
+                <h3>Contact</h3>
+                <p><b>Phone:</b> +371 223 46 114</p>
+                <p><b>Email:</b> info@schtelbe.com</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>Latvia, Riga, Grostonas iela 19 - 1, LV-1013</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>
+                  <a href="javascript:void(0)">Cookie Policy</a> <br />
+                  <a href="javascript:void(0)">Privacy Policy</a><br />
+                  <a href="javascript:void(0)">Terms and Condtions</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-xl-12">
+              <div class="footer-copyright">
+                © Copyright 2026 | Schtelbe Technologies | All Rights Reserved
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="assets/vendor/jquery/jquery.min.js"></script>
+    <script src="assets/vendor/popper/popper.min.js"></script>
+    <script src="assets/vendor/bootstrap/bootstrap.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/fancybox/fancybox.umd.js"></script>
+    <script src="js.js"></script>
+    <script src="schtelbe-step-card-glass.js?v=20260616-1"></script>
+    <script src="schtelbe-footer-glass.js?v=20260617-25"></script>
+    <script src="schtelbe-about-card-glass.js?v=20260616-11"></script>
+    <script src="schtelbe-hero-glass.js?v=20260617-31"></script>
+  </body>
+</html>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aschtelbe Case Study</title>
+    <link rel="icon" type="image/x-icon" href="../fromScratch/assets/img/logo/favicon.png">
+    <link rel="stylesheet" href="assets/vendor/animate/animate.min.css" />
+    <link rel="stylesheet" href="assets/vendor/fontawesome-pro/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css" />
+    <link rel="stylesheet" href="assets/vendor/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="style.css?v=20260617-35" />
+  </head>
+  <body class="body-bg">
+    <svg class="schtelbeGlassFilterDefs" aria-hidden="true" focusable="false">
+      <filter
+        id="schtelbeGlassHeaderDomRefraction"
+        x="-16%"
+        y="-220%"
+        width="132%"
+        height="520%"
+        color-interpolation-filters="sRGB"
+      >
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.014 0.032"
+          numOctaves="3"
+          seed="11"
+          result="schtelbeGlassRefractionNoise"
+        />
+        <feGaussianBlur
+          in="schtelbeGlassRefractionNoise"
+          stdDeviation="1.35"
+          result="schtelbeGlassSoftNoise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="schtelbeGlassSoftNoise"
+          scale="16"
+          xChannelSelector="R"
+          yChannelSelector="G"
+          result="schtelbeGlassDisplaced"
+        />
+        <feColorMatrix
+          in="schtelbeGlassDisplaced"
+          type="matrix"
+          values="1.12 0 0 0 0.02 0 1.1 0 0 0.02 0 0 1.2 0 0.03 0 0 0 1 0"
+        />
+      </filter>
+    </svg>
+
+    <header class="schtelbeGlassSiteHeader">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="schtelbeGlasslogo">
+              <a href="index.html"><img src="assets/img/logo/logo.png" alt="logo"></a>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="d-flex align-item-center justify-content-end gap-5">
+              <nav class="schtelbeGlassMainNav" aria-label="Primary navigation">
+                <a href="#">Services</a>
+                <a href="#">How we work</a>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                  Case studies <span><i class="fa-solid fa-angle-down"></i></span>
+                </a>
+                                
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <div class="schtelbeGlasslogo">
+                          <a href="index.html"><img src="assets/img/logo/logo-2.png" alt="logo 2"></a>
+                        </div>
+                        <button type="button" class="dropdown-close" data-bs-dismiss="modal" aria-label="Close">back</button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="d-flex flex-column gap-2">
+                          <a class="nav-link" href="#">Logistics</a>
+                          <a class="nav-link" href="#">AppLine</a>
+                          <a class="nav-link" href="#">Call center</a>
+                          <a class="nav-link" href="#">Production</a>
+                          <a class="nav-link" href="#">Decathlon Latvia</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+              <div class="theme-btn">
+                <a href="javascript:void(0)"> Contact Us </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="schtelbeGlassPageContent overflow-hidden" aria-label="Page sections">
+
+    <section
+      id="schtelbeGlassHome"
+      class="hero-section case-study-hero"
+    >
+      <div class="hero-bg catestudy-bg">
+        <img src="assets/img/shape/shape-6.png" alt="thumb" />
+      </div>
+
+      <div class="schtelbeHeroGlassShape" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="subtitle slide-3">some kind of motto</span>
+
+        <h1 class="title-slide">Case studies</h1>
+
+        <div class="text slide-5 mt-5">
+          <p>
+            Schtelbe Technologies offers custom software development for your business.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="case-study">
+      <div class="container">
+        <div class="row case-study-wraper">
+          <div class="col-12">
+            <div class="row case-study-card">
+              <div class="col-lg-6 order-1 order-lg-2">
+                <div class="case-study-card-image">
+                  <div class="case-study-card-tags d-flex d-lg-none">
+                    <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Logistics</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-11.svg" alt="icon 11"></span>Flutter</a>
+                  </div>
+                  <img src="assets/img/thumbs/case-study-1.png" alt="case study 1">
+                </div>
+              </div>
+              <div class="col-lg-6 order-2 order-lg-1">
+                <div class="case-study-card-content">
+                  <div class="case-study-card-tags d-none d-lg-flex">
+                    <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Logistics</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-11.svg" alt="icon 11"></span>Flutter</a>
+                  </div>
+                  <h3>Logistics</h3>
+                  <h5>A Smarter Way to Track and Manage</h5>
+                  <div class="text mt-3">
+                    <p>
+                      This project involves the creation of a comprehensive logistics management application for a medium-sized logistics company operating over 50 vehicles.
+                    </p>
+                  </div>
+                  <div class="theme-btn">
+                    <a href="javascript:void(0)"> About Logistics </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="row case-study-card">
+              <div class="col-lg-6 order-1 order-md-1">
+                <div class="case-study-card-image case-study-card-image-left">
+                  <div class="case-study-card-tags d-flex d-lg-none">
+                    <a href="#"><span><img src="assets/img/icon/icon-12.svg" alt="icon 10"></span>Swift</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-13.svg" alt="icon 11"></span>Wellness</a>
+                  </div>
+                  <img src="assets/img/thumbs/case-study-2.png" alt="case study 2">
+                </div>
+              </div>
+              <div class="col-lg-6 order-1 order-md-2">
+                <div class="case-study-card-content case-study-card-content-right">
+                  <div class="case-study-card-tags d-none d-lg-flex">
+                    <a href="#"><span><img src="assets/img/icon/icon-12.svg" alt="icon 10"></span>Swift</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-13.svg" alt="icon 11"></span>Wellness</a>
+                  </div>
+                  <h3>AppLine</h3>
+                  <h5>Smart Calorie & Health Tracker</h5>
+                  <div class="text mt-3">
+                    <p>
+                      This project involves the creation of a comprehensive logistics management application for a medium-sized logistics company operating over 50 vehicles.
+                    </p>
+                  </div>
+                  <div class="theme-btn">
+                    <a href="javascript:void(0)"> About AppLine </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="row case-study-card">
+              <div class="col-lg-6 order-1 order-lg-2">
+                <div class="case-study-card-image">
+                  <div class="case-study-card-tags d-flex d-lg-none">
+                    <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Flutter</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-14.svg" alt="icon 14"></span>Schedule</a>
+                  </div>
+                  <img src="assets/img/thumbs/case-study-3.png" alt="case study 3">
+                </div>
+              </div>
+              <div class="col-lg-6 order-2 order-lg-1">
+                <div class="case-study-card-content">
+                  <div class="case-study-card-tags d-none d-lg-flex">
+                    <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Flutter</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-14.svg" alt="icon 14"></span>Schedule</a>
+                  </div>
+                  <h3>Call center</h3>
+                  <h5>Al Shift management tool</h5>
+                  <div class="text mt-3">
+                    <p>
+                      This project involves the creation of a comprehensive logistics management application for a medium-sized logistics company operating over 50 vehicles.
+                    </p>
+                  </div>
+                  <div class="theme-btn">
+                    <a href="javascript:void(0)"> About Call center </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="row case-study-card">
+              <div class="col-lg-6 order-1 order-md-1">
+                <div class="case-study-card-image case-study-card-image-left">
+                  <div class="case-study-card-tags d-flex d-lg-none">
+                    <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-16.svg" alt="icon 16"></span>Industrial </a>
+                  </div>
+                  <img src="assets/img/thumbs/case-study-4.png" alt="case study 4">
+                </div>
+              </div>
+              <div class="col-lg-6 order-1 order-md-2">
+                <div class="case-study-card-content case-study-card-content-right">
+                  <div class="case-study-card-tags d-none d-lg-flex">
+                    <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-16.svg" alt="icon 16"></span>Industrial </a>
+                  </div>
+                  <h3>Production</h3>
+                  <h5>Visibility Improvement of Production Stages</h5>
+                  <div class="text mt-3">
+                    <p>
+                      This project involves the creation of a comprehensive logistics management application for a medium-sized logistics company operating over 50 vehicles.
+                    </p>
+                  </div>
+                  <div class="theme-btn">
+                    <a href="javascript:void(0)"> About Production </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="row case-study-card">
+              <div class="col-lg-6 order-1 order-lg-2">
+                <div class="case-study-card-image">
+                  <div class="case-study-card-tags d-flex d-lg-none">
+                    <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Fullfilment</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+                  </div>
+                  <img src="assets/img/thumbs/case-study-5.png" alt="case study 5">
+                </div>
+              </div>
+              <div class="col-lg-6 order-2 order-lg-1">
+                <div class="case-study-card-content">
+                  <div class="case-study-card-tags d-none d-lg-flex">
+                    <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Fullfilment</a>
+                    <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+                  </div>
+                  <h3>Decathlon Latvia</h3>
+                  <h5>Picking module development during COVID</h5>
+                  <div class="text mt-3">
+                    <p>
+                      This project involves the creation of a comprehensive logistics management application for a medium-sized logistics company operating over 50 vehicles.
+                    </p>
+                  </div>
+                  <div class="theme-btn">
+                    <a href="javascript:void(0)"> About Decathlon Latvia </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="catestudy-bg-2">
+        <img src="assets/img/shape/shape-6.png" alt="thumb" />
+      </div>
+    </section>
+
+
+   
+    <footer id="schtelbeGlassContacts" class="footer-section">
+      <div class="footer-shape">
+        <img src="assets/img/shape/shape-3.png" alt="shape" />
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12 text-end">
+            <div class="footer-btn grow-2">
+              <a href="javascript:void(0)" class="glass-btn"> We are represented in </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom blur-fade">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-6">
+              <div class="footer-widget-about">
+                <div class="f-logo">
+                  <a href="javascript:void(0)"
+                    ><img src="assets/img/logo/logo-2.png" alt="logo"
+                  /></a>
+                </div>
+                <p>Thinking about a new project or initiative?</p>
+                <a href="javascript:void(0)" class="fw-button"> Contact Us </a>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-menu">
+                <h3>Case studies</h3>
+                <ul>
+                  <li>
+                    <a href="javascript:void(0)">
+                      Transforming Logistics: A Smarter Way to Track and Manage
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AppLine: Smart Calorie & Health Tracker </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AI Shift management tool </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Production Stages Visibility Improvement </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Picking Module for Decathlon Latvia </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-content">
+                <h3>Contact</h3>
+                <p><b>Phone:</b> +371 223 46 114</p>
+                <p><b>Email:</b> info@schtelbe.com</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>Latvia, Riga, Grostonas iela 19 - 1, LV-1013</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>
+                  <a href="javascript:void(0)">Cookie Policy</a> <br />
+                  <a href="javascript:void(0)">Privacy Policy</a><br />
+                  <a href="javascript:void(0)">Terms and Condtions</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-xl-12">
+              <div class="footer-copyright">
+                © Copyright 2026 | Schtelbe Technologies | All Rights Reserved
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="assets/vendor/jquery/jquery.min.js"></script>
+    <script src="assets/vendor/popper/popper.min.js"></script>
+    <script src="assets/vendor/bootstrap/bootstrap.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/fancybox/fancybox.umd.js"></script>
+    <script src="js.js"></script>
+    <script src="schtelbe-step-card-glass.js?v=20260616-1"></script>
+    <script src="schtelbe-footer-glass.js?v=20260617-25"></script>
+    <script src="schtelbe-about-card-glass.js?v=20260616-11"></script>
+    <script src="schtelbe-hero-glass.js?v=20260617-31"></script>
+  </body>
+</html>

@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aschtelbe Logistics</title>
+    <link rel="icon" type="image/x-icon" href="../fromScratch/assets/img/logo/favicon.png">
+    <link rel="stylesheet" href="assets/vendor/animate/animate.min.css" />
+    <link rel="stylesheet" href="assets/vendor/fontawesome-pro/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css" />
+    <link rel="stylesheet" href="assets/vendor/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="style.css?v=20260617-35" />
+  </head>
+  <body class="body-bg">
+    <svg class="schtelbeGlassFilterDefs" aria-hidden="true" focusable="false">
+      <filter
+        id="schtelbeGlassHeaderDomRefraction"
+        x="-16%"
+        y="-220%"
+        width="132%"
+        height="520%"
+        color-interpolation-filters="sRGB"
+      >
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.014 0.032"
+          numOctaves="3"
+          seed="11"
+          result="schtelbeGlassRefractionNoise"
+        />
+        <feGaussianBlur
+          in="schtelbeGlassRefractionNoise"
+          stdDeviation="1.35"
+          result="schtelbeGlassSoftNoise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="schtelbeGlassSoftNoise"
+          scale="16"
+          xChannelSelector="R"
+          yChannelSelector="G"
+          result="schtelbeGlassDisplaced"
+        />
+        <feColorMatrix
+          in="schtelbeGlassDisplaced"
+          type="matrix"
+          values="1.12 0 0 0 0.02 0 1.1 0 0 0.02 0 0 1.2 0 0.03 0 0 0 1 0"
+        />
+      </filter>
+    </svg>
+
+    <header class="schtelbeGlassSiteHeader single-case-study-header">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 col-6">
+            <div class="schtelbeGlasslogo single-header">
+              <a href="index.html"><img src="assets/img/logo/logo.png" alt="logo"></a>
+            </div>
+          </div>
+          <div class="col-md-8 col-6">
+            <div class="d-flex align-item-center justify-content-end gap-5">
+              <nav class="schtelbeGlassMainNav" aria-label="Primary navigation">
+                <a href="#">Services</a>
+                <a href="#">How we work</a>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                  Case studies <span><i class="fa-solid fa-angle-down"></i></span>
+                </a>
+                                
+                <div class="modal dropdown-modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <div class="schtelbeGlasslogo">
+                          <a href="index.html"><img src="assets/img/logo/logo-2.png" alt="logo 2"></a>
+                        </div>
+                        <button type="button" class="dropdown-close" data-bs-dismiss="modal" aria-label="Close">back</button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="d-flex flex-column gap-2">
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Logistics</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">AppLine</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Call center</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Production</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Decathlon Latvia</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+              <div class="theme-btn">
+                <a href="javascript:void(0)"> Contact Us </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal dropdown-sub-modal fade" id="examplesubModal" tabindex="-1" aria-labelledby="examplesubModalLabe" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-body">
+                  <div class="sub-dropdown">
+                    <div class="info-wraper">
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-18.svg" alt="icon 18">
+                        <div>
+                          <h5>Logistics</h5>
+                          <p>A Smarter Way to Track and Manage</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-19.svg" alt="icon 19">
+                        <div>
+                          <h5>AppLine</h5>
+                          <p>Smart Calorie & Health Tracker</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-20.svg" alt="icon 20">
+                        <div>
+                          <h5>Call center</h5>
+                          <p>Al Shift management tool</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-21.svg" alt="icon 21">
+                        <div>
+                          <h5>Production</h5>
+                          <p>Visibility Improvement of Production Stages</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-22.svg" alt="icon 22">
+                        <div>
+                          <h5>Decathlon Latvia</h5>
+                          <p>Picking module development during COVID</p>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="schtelbeGlassPageContent" aria-label="Page sections">
+
+
+    <section class="single-case-study-hero logistic-hero">
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-12">
+            <div class="hero-content">
+
+              <h1 class="title-slide">Transforming Logistics: A Smarter Way to Track and Manage</h1>
+      
+              <div class="text slide-5 mt-2 px-5">
+                <p>
+                  Unified logistics platform for tracking, communication,
+                  auto-container registration and car management.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="case-study-card-tags">
+          <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Logistics</a>
+          <a href="#"><span><img src="assets/img/icon/icon-11.svg" alt="icon 11"></span>Flutter</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="about-section single-case-study-about">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-xl-5 order-2 order-xl-1">
+            <div class="about-content">
+              <p class="slide-2 mb-4">About project</p>
+              <h2 class="slide-3 mt-5">
+                Contact.
+              </h2>
+              <p class="slide-4 about-content-text">This project involves the creation of a comprehensive logistics management application for a medium-sized logistics company operating over 50 vehicles. The aim was to digitize operations and consolidate various communication channels - calls, emails, WhatsApp messages - into a single, unified platform. </p>
+              <p class="slide-5 mt-3 about-content-text">The system features three levels of access (Administration, Mechanics, Drivers) and offers functionalities such as voyage creation, automated container logging, advanced trip planning, and real-time driver data within the EU. The implementation resulted in increased operational efficiency, reduced manual workload, and improved communication across all departments.</p>
+            </div>
+          </div>
+          <div class="col-xl-6 order-1 order-xl-2">
+            <div class="about-counting">
+              <div class="item parallax-card grow-2">
+                <div class="item-bg">
+                  <svg
+                    width="295"
+                    height="249"
+                    viewBox="0 0 295 249"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      stroke="white"
+                      stroke-width="5"
+                    />
+                    <g filter="url(#filter0_i_80_2937)">
+                      <rect
+                        width="294.143"
+                        height="249"
+                        rx="20"
+                        fill="black"
+                        fill-opacity="0.13"
+                      />
+                    </g>
+                    <rect
+                      x="3.01172"
+                      y="3"
+                      width="288.12"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="3"
+                      y="3"
+                      width="288"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <defs>
+                      <filter
+                        id="filter0_i_80_2937"
+                        x="0"
+                        y="0"
+                        width="294.143"
+                        height="262.5"
+                        filterUnits="userSpaceOnUse"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feFlood
+                          flood-opacity="0"
+                          result="BackgroundImageFix"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in="SourceGraphic"
+                          in2="BackgroundImageFix"
+                          result="shape"
+                        />
+                        <feColorMatrix
+                          in="SourceAlpha"
+                          type="matrix"
+                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                          result="hardAlpha"
+                        />
+                        <feOffset dy="38" />
+                        <feGaussianBlur stdDeviation="6.75" />
+                        <feComposite
+                          in2="hardAlpha"
+                          operator="arithmetic"
+                          k2="-1"
+                          k3="1"
+                        />
+                        <feColorMatrix
+                          type="matrix"
+                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.21 0"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in2="shape"
+                          result="effect1_innerShadow_80_2937"
+                        />
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <h3>Project <br> Name</h3>
+                <p>
+                  Container registration + Logistics management 
+                </p>
+              </div>
+              <div class="item parallax-card grow-3 last">
+                <div class="item-bg">
+                  <svg
+                    width="295"
+                    height="249"
+                    viewBox="0 0 295 249"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      stroke="white"
+                      stroke-width="5"
+                    />
+                    <g filter="url(#filter0_i_80_2937)">
+                      <rect
+                        width="294.143"
+                        height="249"
+                        rx="20"
+                        fill="black"
+                        fill-opacity="0.13"
+                      />
+                    </g>
+                    <rect
+                      x="3.01172"
+                      y="3"
+                      width="288.12"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="3"
+                      y="3"
+                      width="288"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <defs>
+                      <filter
+                        id="filter0_i_80_2937"
+                        x="0"
+                        y="0"
+                        width="294.143"
+                        height="262.5"
+                        filterUnits="userSpaceOnUse"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feFlood
+                          flood-opacity="0"
+                          result="BackgroundImageFix"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in="SourceGraphic"
+                          in2="BackgroundImageFix"
+                          result="shape"
+                        />
+                        <feColorMatrix
+                          in="SourceAlpha"
+                          type="matrix"
+                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                          result="hardAlpha"
+                        />
+                        <feOffset dy="38" />
+                        <feGaussianBlur stdDeviation="6.75" />
+                        <feComposite
+                          in2="hardAlpha"
+                          operator="arithmetic"
+                          k2="-1"
+                          k3="1"
+                        />
+                        <feColorMatrix
+                          type="matrix"
+                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.21 0"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in2="shape"
+                          result="effect1_innerShadow_80_2937"
+                        />
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <h3>Project <br> Area</h3>
+                <p>Container registration + Logistics management </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="solution-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="solution-left solution-box">
+              <span class="solution-caption slide-2 mb-3 mb-md-5 d-inline-block">From Challenges to Solutions</span>
+              <div>
+                <h2 class="slide-3">Project Journey</h2>
+                <p>In the rapidly evolving logistics industry, companies must adopt digital solutions to remain competitive. The client company faced challenges due to fragmented communication channels and manual processes, leading to inefficiencies and increased operational costs. This project addresses these issues by developing an integrated application that streamlines logistics operations and enhances internal communication.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="solution-right solution-box">
+              <div class="solution-image">
+                <img src="assets/img/thumbs/logistics-solution.png" alt="logistics solution">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="solution-left solution-box">
+              <h4 class="slide-3">Problem Definition</h4>
+              <p>The logistics company relied on disparate sources—calls, emails, WhatsApp — for daily operations, causing delays, miscommunication, and redundant manual work. There was a pressing need to digitize operations and create a cohesive internal environment to improve efficiency and data management.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="solution-right solution-box">
+              <h4 class="slide-3">Methodology</h4>
+              <p>A user-centered design approach was employed, involving stakeholders from all access levels to gather requirements. Agile development methodologies facilitated iterative progress and continuous feedback integration. The application was developed using modern IT solutions, best UX/UI principles, and frameworks suitable for cross-platform deployment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="objectives-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="objectives-banner">
+              <img src="assets/img/thumbs/logistics-banner.jpg" alt="logistics banner">
+            </div>
+          </div>
+          <div class="col-12">
+            <h2 class="objectives-title">Objectives</h2>
+          </div>
+          <div class="col-lg-6">
+            <div class="objectives-list">
+              <ul>
+                <li>To develop an application with three levels of access: Administration, Mechanics, and Drivers.</li>
+                <li>To automate container logging through integration with the local BCT platform.</li>
+                <li>To streamline voyage creation and advanced trip planning.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="objectives-list">
+              <ul>
+                <li>To enhance internal communication with features like voice messaging.</li>
+                <li>To provide real-time data and progress monitoring within the EU.</li>
+                <li>To implement both desktop and mobile versions for accessibility.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="features-area">
+      <div class="features-shape features-shape-1"> 
+        <img src="assets/img/shape/shape-6.png" alt="shape 6">
+      </div>
+      <div class="features-shape features-shape-2"> 
+        <img src="assets/img/shape/shape-6.png" alt="shape 6">
+      </div>
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-12">
+            <div class="features-title">
+              <span class="features-caption d-inline-block mb-3">Lorem ipsum</span>
+              <h2>Features and Capabilities</h2>
+            </div>
+          </div>
+          <div class="col-xl-4 col-6">
+            <div class="features-card">
+              <h3>Driver Level:</h3>
+              <ul>
+                <li>Easy Trip Planning: User-friendly interface for scheduling and managing trips.</li>
+                <li>Navigation Integration: Seamless connection with Waze and Google Maps.</li>
+                <li>Advanced Trip Planning: Allows for scheduling and resource allocation ahead of time.</li>
+                <li>Statistical Monitoring: Personal performance metrics, KPIs, and feedback.</li>
+                <li>Direct Communication: Streamlined communication with administration.</li>
+              </ul>
+            </div>
+            <div class="features-card d-block d-xl-none mt-4">
+              <h3>Administration Level:</h3>
+              <ul>
+                <li>Voyage Creation: Simplifies the process of planning and initiating voyages.</li>
+                <li>Automated Container Logging: Integrates with the BCT platform to eliminate manual data entry.</li>
+                <li>Advanced Trip Planning: Allows for scheduling and resource allocation ahead of time.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-6">
+            <div class="features-card">
+              <h3>Administration Level:</h3>
+              <ul>
+                <li>Voyage Creation: Simplifies the process of planning and initiating voyages.</li>
+                <li>Automated Container Logging: Integrates with the BCT platform to eliminate manual data entry.</li>
+                <li>Advanced Trip Planning: Allows for scheduling and resource allocation ahead of time.</li>
+                <li>Document Storage and Exchange: Facilitates quick access and sharing of important documents.</li>
+                <li>Internal Communication: Includes voice messaging for instant communication.</li>
+                <li>Data Visualisation Dashboards: Provides history and statistics for informed decision-making.</li>
+                <li>Trip History: Maintains records of past trips for analysis.</li>
+                <li>Current Progress Monitoring: Real-time tracking of ongoing operations.</li>
+                <li>Car Maintenance History: Tracks maintenance schedules and records.</li>
+                <li>Team Management: Manages staff assignments and roles.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-6">
+            <div class="features-card d-none d-xl-block">
+              <h3>Mechanic Level:</h3>
+              <ul>
+                <li>Maintenance Scheduling: Alerts and schedules for vehicle maintenance.</li>
+                <li>Resource Allocation: Manages parts and tools inventory.</li>
+                <li>Reporting Systems: Easy reporting of mechanical issues and resolutions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="conclusion-area">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-6">
+            <div class="conclusion-left">
+              <span class="conclusion-caption d-inline-block mb-4 md-md-5">Lorem ipsum</span>
+              <h2>Conclusion</h2>
+              <p>The integrated logistics management system successfully addressed the company's operational challenges. <br> <br>
+
+                By consolidating communication channels and automating key processes, the company improved efficiency, reduced costs, and enhanced employee collaboration. The scalable nature of the application allows for future enhancements and integration with additional systems.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="contact-box">
+              <h2>Contact us</h2>
+              <p>We value our relationships with our clients and partners. If you have any questions, need advice, or would like to learn more about our services, please contact us—we’ll get back to you as soon as possible.</p>
+              <div class="theme-btn">
+                <a href="javascript:void(0)"> Contact Us </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="deliver-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h2 class="deliver-title">Logistics Solutions We Deliver</h2>
+          </div>
+          <div class="col-12">
+            <div class="deliver-tags">
+              <a href="#" class="deliver-tag">Voyage Creation</a>
+              <a href="#" class="deliver-tag">Auto-container Logging</a>
+              <a href="#" class="deliver-tag">Trip Planning</a>
+              <a href="#" class="deliver-tag">Document Storage</a>
+              <a href="#" class="deliver-tag">Internal Communication</a>
+              <a href="#" class="deliver-tag">Data Visualisation</a>
+              <a href="#" class="deliver-tag">Maintenance History</a>
+              <a href="#" class="deliver-tag">Team Management</a>
+              <a href="#" class="deliver-tag">Trip History</a>
+              <a href="#" class="deliver-tag">Progress Monitoring</a>
+              <a href="#" class="deliver-tag">Easy Trip Planning</a>
+              <a href="#" class="deliver-tag">Navigation Integration</a>
+              <a href="#" class="deliver-tag">Incident Reporting</a>
+              <a href="#" class="deliver-tag">Statistical Monitoring</a>
+              <a href="#" class="deliver-tag">Direct Communication</a>
+              <a href="#" class="deliver-tag">Maintenance Scheduling</a>
+              <a href="#" class="deliver-tag">Resource Allocation</a>
+              <a href="#" class="deliver-tag">Reporting Systems</a>
+              <a href="#" class="deliver-tag">Fuel Control</a>
+              <a href="#" class="deliver-tag">Driving Reporting</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="experts-section">
+      <div class="experts-container">
+        <h2 class="experts-title title-slide">
+          Other case studies
+        </h2>
+
+        <div class="experts-grid case-experts-grid">
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-12.svg" alt="icon 10"></span>Swift</a>
+              <a href="#"><span><img src="assets/img/icon/icon-13.svg" alt="icon 11"></span>Wellness</a>
+            </div>
+            <div class="expert-card__info">
+              <h4>AppLine</h4>
+            </div>
+          </div>
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Flutter</a>
+              <a href="#"><span><img src="assets/img/icon/icon-14.svg" alt="icon 14"></span>Schedule</a>
+            </div>
+            <div class="expert-card__info">
+              <h4>AI Shift management tool</h4>
+            </div>
+          </div>
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+              <a href="#"><span><img src="assets/img/icon/icon-16.svg" alt="icon 16"></span>Industrial </a>
+            </div>
+            <div class="expert-card__info">
+              <h4>Production Monitoring</h4>
+            </div>
+          </div>
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Fullfilment</a>
+              <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+            </div>
+            <div class="expert-card__info">
+              <h4>Decathlon Picking Module</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="experts-shape"></div>
+    </section>
+
+
+   
+    <footer id="schtelbeGlassContacts" class="footer-section">
+      <div class="footer-shape">
+        <img src="assets/img/shape/shape-3.png" alt="shape" />
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12 text-end">
+            <div class="footer-btn grow-2">
+              <a href="javascript:void(0)" class="glass-btn"> We are represented in </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom blur-fade">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-6">
+              <div class="footer-widget-about">
+                <div class="f-logo">
+                  <a href="javascript:void(0)"
+                    ><img src="assets/img/logo/logo-2.png" alt="logo"
+                  /></a>
+                </div>
+                <p>Thinking about a new project or initiative?</p>
+                <a href="javascript:void(0)" class="fw-button"> Contact Us </a>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-menu">
+                <h3>Case studies</h3>
+                <ul>
+                  <li>
+                    <a href="javascript:void(0)">
+                      Transforming Logistics: A Smarter Way to Track and Manage
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AppLine: Smart Calorie & Health Tracker </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AI Shift management tool </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Production Stages Visibility Improvement </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Picking Module for Decathlon Latvia </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-content">
+                <h3>Contact</h3>
+                <p><b>Phone:</b> +371 223 46 114</p>
+                <p><b>Email:</b> info@schtelbe.com</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>Latvia, Riga, Grostonas iela 19 - 1, LV-1013</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>
+                  <a href="javascript:void(0)">Cookie Policy</a> <br />
+                  <a href="javascript:void(0)">Privacy Policy</a><br />
+                  <a href="javascript:void(0)">Terms and Condtions</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-xl-12">
+              <div class="footer-copyright">
+                © Copyright 2026 | Schtelbe Technologies | All Rights Reserved
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="assets/vendor/jquery/jquery.min.js"></script>
+    <script src="assets/vendor/popper/popper.min.js"></script>
+    <script src="assets/vendor/bootstrap/bootstrap.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/fancybox/fancybox.umd.js"></script>
+    <script src="js.js"></script>
+    <script src="schtelbe-step-card-glass.js?v=20260616-1"></script>
+    <script src="schtelbe-footer-glass.js?v=20260617-25"></script>
+    <script src="schtelbe-about-card-glass.js?v=20260616-11"></script>
+    <script src="schtelbe-hero-glass.js?v=20260617-31"></script>
+  </body>
+</html>
